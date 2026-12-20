@@ -1,0 +1,4 @@
+design,LUT,FF,BRAM_tiles,DSP48E1,WNS_ns,WHS_ns,TNS_ns,THS_ns,estimated_power_W,confidence
+Accelerator,3504,6024,2.5,7,0.736,0.032,0,0,0.166,Low
+SoC,7363,11436,4.5,7,1.120,0.027,0,0,1.798,Medium
+Available,53200,106400,140,220,,,,,,

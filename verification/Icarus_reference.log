@@ -1,0 +1,34 @@
+MATCH M1 row=840 Python=1d RTL=1d time=256125000
+MATCH M1 row=848 Python=3ffc3 RTL=3ffc3 time=258435000
+MATCH M1 row=856 Python=3ffca RTL=3ffca time=260975000
+PASS M1 accepted=4096 checked=4096 cycles=125093 stalled_cycles=14477
+tb_hex_m1.v:95: $finish called at 1251795000 (1ps)
+Derivative -27 square 729
+MATCH M2 row=840 Python=3ffe50000002d9 RTL=3ffe50000002d9 time=16970000
+Derivative -6 square 36
+MATCH M2 row=848 Python=3fffa000000024 RTL=3fffa000000024 time=17130000
+Derivative 1 square 1
+MATCH M2 row=856 Python=1000000001 RTL=1000000001 time=17290000
+PASS M2 samples=4096 cycles=8192
+tb_hex_m2.v:67: $finish called at 82080000 (1ps)
+MATCH M3 row=840 Python=28f3 RTL=28f3 time=8560000
+MATCH M3 row=848 Python=3158 RTL=3158 time=8640000
+MATCH M3 row=856 Python=3153 RTL=3153 time=8720000
+PASS M3 samples=4096 cycles=4096
+tb_hex_m3.v:56: $finish called at 41120000 (1ps)
+Candidate index 848
+MATCH M4 row=0 Python=350 RTL=350 time=8850000
+Candidate index 1104
+MATCH M4 row=2 Python=450 RTL=450 time=11960000
+Candidate index 1345
+MATCH M4 row=4 Python=541 RTL=541 time=14900000
+PASS M4 samples=4096 requests=13 beats=13 cycles=4868
+hex_feedback.v:168: $finish called at 48840000 (1ps)
+Refined index 708 width 34
+MATCH M5 row=0 Python=2c40022 RTL=2c40022 time=14480000
+RR 256 class 7
+MATCH M5 row=3 Python=1007 RTL=1007 time=22890000
+RR 250 class 0
+MATCH M5 row=21 Python=fa0 RTL=fa0 time=101380000
+PASS M5 samples=4096 requests=13 beats=13 cycles=12068
+hex_feedback.v:168: $finish called at 120840000 (1ps)

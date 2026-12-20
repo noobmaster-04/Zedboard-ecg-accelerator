@@ -1,0 +1,7 @@
+input,path,normal,brady,tachy,pvc,unknown
+synthetic,Golden model,6,4,10,1,30
+synthetic,PS only,6,4,10,1,30
+synthetic,PL core,6,4,10,1,30
+synthetic,PS–PL,6,4,10,1,30
+full,PS only,2198,0,0,0,72
+full,PS–PL,2198,0,0,0,72
